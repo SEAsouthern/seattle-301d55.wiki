@@ -14,6 +14,28 @@ Chaining - Placing several methods on same selector. Use dot notation.
 
 Place script at the end of the page before closing of the </body> tag. 
 
+Retrieving:
 .html() - Only retrieves the HTML inside the first element in the matched set along with descendants.
 
 .text() - Returns content from every element along with descendants.
+
+Updating:
+.html()
+.text()
+.replaceWith()
+.remove()
+
+Inserting elements
+.before()
+.after()
+.prepend()
+.append()
+
+Getting and setting attributes
+.attr()
+.removeAttr()
+.addClass()
+.removeClass()
+
+.css method lets you retrieve and set the values of CSS properties. Indicate with parenthesis. 
+Example: var backgroundColor = $('li').css('background-color');
