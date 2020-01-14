@@ -23,3 +23,10 @@ Representational state transfer (REST) is a software architectural style that de
 "Web resources" were first defined on the World Wide Web as documents or files identified by their URLs. However, today they have a much more generic and abstract definition that encompasses every thing or entity that can be identified, named, addressed, or handled, in any way whatsoever, on the Web. In a RESTful Web service, requests made to a resource's URI will elicit a response with a payload formatted in HTML, XML, JSON, or some other format. The response can confirm that some alteration has been made to the stored resource, and the response can provide hypertext links to other related resources or collections of resources. When HTTP is used, as is most common, the operations (HTTP methods) available are GET, HEAD, POST, PUT, PATCH, DELETE, CONNECT, OPTIONS and TRACE.[2]
 
 https://en.wikipedia.org/wiki/Representational_state_transfer
+
+APIs set up:
+Google
+LocationIQ
+DarkSky
+Yelp
+MovieDataBase
