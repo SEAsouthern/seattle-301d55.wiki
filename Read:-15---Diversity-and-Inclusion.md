@@ -1,0 +1,3 @@
+Throughout the 70s and early 80s the number of women in computer science rose dramatically, peaking at 37% in 1984. Since then it has fallen precipitously, down to only 18% today.
+
+The mid-80s marketing strategy of targeting boys may have a played a large part. After the video game crash of 1984 marketers targeted boys for their games. This created a chicken-and-egg cycle. More boys played video games so advertisers targeted boys so more boys played video games. Since most home computers at the time were oriented around gaming this meant that more boys had access to computers. This meant that boys had more experience with computers than girls. This made it easier for boys to pass computer science classes. 
